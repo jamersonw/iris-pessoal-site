@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidade — Íris Pessoal</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --fg: #16181d;
+    --muted: #5c636e;
+    --line: #e3e6ea;
+    --accent: #2b4a8b;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #101216;
+      --fg: #e8eaed;
+      --muted: #9aa2ad;
+      --line: #272b32;
+      --accent: #8fa9dd;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #101216;
+    --fg: #e8eaed;
+    --muted: #9aa2ad;
+    --line: #272b32;
+    --accent: #8fa9dd;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  main {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 72px 16px 96px;
+  }
+  h1 {
+    font-size: 28px;
+    line-height: 1.25;
+    margin: 0 0 8px;
+    letter-spacing: -0.015em;
+  }
+  .sub { color: var(--muted); margin: 0 0 40px; }
+  h2 {
+    font-size: 17px;
+    margin: 36px 0 10px;
+    letter-spacing: -0.005em;
+  }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 20px; }
+  li { margin-bottom: 6px; }
+  a { color: var(--accent); }
+  footer {
+    margin-top: 56px;
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 14px;
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Política de Privacidade</h1>
+  <p class="sub">Íris Pessoal — vigente desde 26 de novembro de 2026.</p>
+
+  <h2>1. Quem opera a aplicação</h2>
+  <p>A Íris Pessoal é operada por Jamerson Wischneski, pessoa física, para uso exclusivamente próprio. A aplicação não é distribuída, não é comercializada e não possui outros usuários além do próprio titular da conta Google que concede o acesso.</p>
+
+  <h2>2. Quais dados são acessados</h2>
+  <p>Mediante autorização explícita do titular na tela de consentimento do Google, a aplicação pode acessar:</p>
+  <ul>
+    <li><strong>Gmail</strong> — leitura de mensagens e seus anexos, para identificar compromissos, prazos, documentos recebidos e assuntos pendentes de resposta; criação de rascunhos e envio de mensagens, somente a pedido do titular. A aplicação não apaga nem arquiva mensagens.</li>
+    <li><strong>Google Calendar</strong> — leitura de eventos, para antecipar compromissos e o preparo que exigem; criação e alteração de eventos a pedido do titular.</li>
+    <li><strong>Google Drive</strong> — leitura de arquivos e metadados, para verificar se documentos esperados foram entregues; criação de documentos a pedido do titular.</li>
+  </ul>
+  <p>O acesso é concedido pelo próprio titular, sobre a própria conta, e pode ser revogado a qualquer momento.</p>
+
+  <h2>3. Para que os dados são usados</h2>
+  <p>Para gerar, para o próprio titular, resumos e alertas sobre o que exige atenção: prazos a vencer, documentos recebidos, compromissos próximos e assuntos em aberto. E para executar tarefas que o titular pede expressamente: redigir uma mensagem, marcar um compromisso, salvar um documento.</p>
+  <p>As rotinas que rodam sozinhas apenas leem. Toda escrita parte de um pedido do titular, e todo envio de e-mail depende da confirmação dele sobre o texto final.</p>
+  <p>Os dados não são usados para qualquer outra finalidade.</p>
+
+  <h2>4. Compartilhamento</h2>
+  <p>Nenhum dado obtido das APIs do Google é vendido, alugado, publicado ou transferido a terceiros. Não há anunciantes, não há análise de mercado, não há revenda.</p>
+  <p>O processamento dos textos para geração dos resumos é feito por modelos de linguagem acessados por API, que atuam como processadores sob instrução do titular e não utilizam esse conteúdo para treinamento.</p>
+
+  <h2>5. Uso limitado</h2>
+  <p>O uso e a transferência de informações recebidas das APIs do Google por esta aplicação obedecem à <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener noreferrer">Google API Services User Data Policy</a>, incluindo os requisitos de Uso Limitado (Limited Use).</p>
+  <p>Em particular, os dados obtidos não são usados para desenvolver, aprimorar ou treinar modelos de inteligência artificial generalizados.</p>
+
+  <h2>6. Armazenamento e retenção</h2>
+  <p>A aplicação armazena apenas o mínimo necessário para não repetir avisos já dados: identificadores de mensagens e arquivos já processados, títulos, datas e o estado de cada pendência. Conteúdo integral de mensagens não é mantido após o processamento.</p>
+  <p>Os dados ficam em servidor privado sob controle do titular, com acesso restrito. Credenciais de acesso são armazenadas com permissão restrita ao usuário do serviço.</p>
+  <p>Registros de pendências encerradas são descartados periodicamente.</p>
+
+  <h2>7. Revogação de acesso</h2>
+  <p>O titular pode revogar o acesso a qualquer momento em <a href="https://myaccount.google.com/permissions" rel="noopener noreferrer">myaccount.google.com/permissions</a>. A revogação interrompe imediatamente qualquer acesso futuro.</p>
+  <p>Mediante revogação, os registros locais derivados são apagados.</p>
+
+  <h2>8. Segurança</h2>
+  <p>O acesso é feito por OAuth 2.0, sem armazenamento de senha. Os tokens ficam em arquivo de permissão restrita em servidor privado. Os escopos pedidos são os mínimos para as tarefas descritas: a aplicação não solicita permissão para apagar ou arquivar mensagens.</p>
+
+  <h2>9. Alterações</h2>
+  <p>Eventuais alterações desta política serão publicadas nesta mesma página, com atualização da data de vigência.</p>
+
+  <h2>10. Contato</h2>
+  <p>jamersonw@gmail.com</p>
+
+  <footer>Atualizado em 26 de novembro de 2026. · <a href="/">Início</a></footer>
+</main>
+</body>
+</html>

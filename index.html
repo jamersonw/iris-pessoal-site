@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Íris Pessoal</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --fg: #16181d;
+    --muted: #5c636e;
+    --line: #e3e6ea;
+    --accent: #2b4a8b;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #101216;
+      --fg: #e8eaed;
+      --muted: #9aa2ad;
+      --line: #272b32;
+      --accent: #8fa9dd;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #101216;
+    --fg: #e8eaed;
+    --muted: #9aa2ad;
+    --line: #272b32;
+    --accent: #8fa9dd;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  main {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 72px 16px 96px;
+  }
+  h1 {
+    font-size: 30px;
+    line-height: 1.25;
+    margin: 0 0 8px;
+    letter-spacing: -0.015em;
+  }
+  .sub {
+    color: var(--muted);
+    margin: 0 0 40px;
+  }
+  h2 {
+    font-size: 17px;
+    margin: 40px 0 10px;
+    letter-spacing: -0.005em;
+  }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 20px; }
+  li { margin-bottom: 6px; }
+  a { color: var(--accent); }
+  footer {
+    margin-top: 56px;
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 14px;
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Íris Pessoal</h1>
+  <p class="sub">Assistente pessoal de uso privado, operada por Jamerson Wischneski.</p>
+
+  <h2>O que é</h2>
+  <p>A Íris Pessoal é uma aplicação de uso individual, sem distribuição pública e sem cadastro aberto. Ela lê a caixa de e-mail, a agenda e os arquivos do próprio titular da conta para organizar compromissos, prazos e pendências, e apresenta esse resumo ao titular.</p>
+  <p>Não há outros usuários. Não há produto comercial associado. A aplicação existe para automatizar o trabalho de uma única pessoa sobre os seus próprios dados.</p>
+
+  <h2>O que ela faz</h2>
+  <ul>
+    <li>Lê mensagens de e-mail recebidas para identificar o que exige resposta, decisão ou acompanhamento.</li>
+    <li>Lê os eventos da agenda para antecipar compromissos e preparação necessária.</li>
+    <li>Lê arquivos e documentos no Drive do titular para verificar se algo pendente já foi entregue.</li>
+    <li>Monta um resumo diário com o que mudou e o que ainda está em aberto.</li>
+    <li>A pedido do titular, escreve rascunhos, cria eventos na agenda e salva documentos no Drive.</li>
+  </ul>
+
+  <h2>O que ela não faz</h2>
+  <ul>
+    <li>Não envia e-mail por iniciativa própria: só quando o titular pede, e depois de ele confirmar o texto final.</li>
+    <li>Não escreve nada nas rotinas automáticas, que apenas leem.</li>
+    <li>Não apaga nem arquiva e-mails.</li>
+    <li>Não compartilha, publica, vende ou transfere dados a terceiros.</li>
+    <li>Não oferece acesso a nenhuma outra pessoa.</li>
+    <li>Não usa os dados para treinar modelos.</li>
+  </ul>
+
+  <h2>Privacidade</h2>
+  <p>O tratamento dos dados está descrito na <a href="/privacidade.html">Política de Privacidade</a>.</p>
+
+  <h2>Contato</h2>
+  <p>jamersonw@gmail.com</p>
+
+  <footer>Atualizado em 26 de novembro de 2026.</footer>
+</main>
+</body>
+</html>
